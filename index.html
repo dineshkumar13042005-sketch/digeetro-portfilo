@@ -1,0 +1,2225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digeetro Digital &bull; Client Deliverables &amp; Growth Dashboard</title>
+    <!-- Google Fonts for Modern Typography & Editorial Serif Italic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Caveat:wght@600;700&family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Ambient Animated Violet Flow Waves & Aurora Layers -->
+    <div class="ambient-glow glow-top-center" aria-hidden="true"></div>
+    <div class="ambient-glow glow-top-wireframe" aria-hidden="true"></div>
+    <div class="ambient-glow glow-bottom-right" aria-hidden="true"></div>
+    <div class="violet-flow-backdrop" aria-hidden="true">
+        <div class="violet-flow-stream stream-one"></div>
+        <div class="violet-flow-stream stream-two"></div>
+        <svg class="violet-flow-svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+            <defs>
+                <linearGradient id="violetRibbonGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#7c3aed" stop-opacity="0" />
+                    <stop offset="35%" stop-color="#a855f7" stop-opacity="0.55" />
+                    <stop offset="65%" stop-color="#c084fc" stop-opacity="0.65" />
+                    <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+                </linearGradient>
+                <linearGradient id="violetRibbonGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#6d28d9" stop-opacity="0" />
+                    <stop offset="50%" stop-color="#9333ea" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#d8b4fe" stop-opacity="0" />
+                </linearGradient>
+            </defs>
+            <path class="violet-wave-path wave-1" d="M-200,260 C180,140 520,380 900,240 C1220,120 1460,300 1720,200"
+                fill="none" stroke="url(#violetRibbonGrad1)" stroke-width="5" />
+            <path class="violet-wave-path wave-2" d="M-200,520 C220,640 560,380 940,520 C1280,640 1500,420 1760,540"
+                fill="none" stroke="url(#violetRibbonGrad2)" stroke-width="4" />
+            <path class="violet-wave-path wave-3" d="M-200,760 C240,650 620,860 1000,720 C1340,590 1540,790 1780,690"
+                fill="none" stroke="url(#violetRibbonGrad1)" stroke-width="3.5" />
+        </svg>
+    </div>
+
+    <div class="dashboard-layout">
+
+        <!-- ========================================================
+             1. PERSISTENT DARK NAVY/INDIGO LEFT SIDEBAR
+             ======================================================== -->
+        <aside class="sidebar-panel" aria-label="Sidebar Navigation">
+
+            <!-- Top Brand Logo Round & Title -->
+            <div class="sidebar-brand-box">
+                <a href="#deliverables" class="brand-squircle-link" title="Digeetro Digital Solution">
+                    <img src="digeetro-logo.jpg" alt="Digeetro Logo" class="brand-logo-img">
+                </a>
+                <div class="brand-title-meta">
+                    <h2 class="brand-name">DIGEETRO DIGITAL SOLUTION</h2>
+                </div>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="sidebar-nav-menu" aria-label="Deliverable Sections">
+                <a href="#card-performance" class="nav-item-link active-link" data-filter="performance">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <path d="M3 3v18h18" />
+                            <path d="m19 9-5 5-4-4-3 3" />
+                        </svg>
+                    </span>
+                    <span class="nav-text">Performance</span>
+                </a>
+
+                <a href="#card-poster" class="nav-item-link" data-filter="poster">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                            <circle cx="9" cy="9" r="2" />
+                            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                        </svg>
+                    </span>
+                    <span class="nav-text">Posters</span>
+                </a>
+
+                <a href="#card-video" class="nav-item-link" data-filter="video">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <polygon points="6 3 20 12 6 21 6 3" />
+                        </svg>
+                    </span>
+                    <span class="nav-text">Video</span>
+                </a>
+
+                <a href="#card-web-seo" class="nav-item-link" data-filter="web-seo">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.3-4.3" />
+                        </svg>
+                    </span>
+                    <span class="nav-text">Website &amp; SEO</span>
+                </a>
+
+                <a href="#card-insta-clients" class="nav-item-link" data-filter="insta">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </span>
+                    <span class="nav-text">Client Profiles</span>
+                </a>
+
+                <a href="#card-reviews" class="nav-item-link" data-filter="reviews">
+                    <span class="nav-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                    </span>
+                    <span class="nav-text">Client Reviews</span>
+                </a>
+            </nav>
+
+        </aside>
+
+        <!-- ========================================================
+             2. MAIN WORKSPACE / BRIGHT LAVENDER CONTENT AREA
+             ======================================================== -->
+        <main class="main-dashboard-content">
+
+            <!-- Top Header Filter Bar with Pills & CTA -->
+            <header class="top-dashboard-nav">
+                <nav class="top-nav-tabs" aria-label="Deliverable Filters">
+                    <button type="button" class="tab-btn active-tab" data-filter="performance">
+                        <span>1. Performance</span>
+                    </button>
+                    <button type="button" class="tab-btn" data-filter="poster">
+                        <span>2. Poster</span>
+                    </button>
+                    <button type="button" class="tab-btn" data-filter="video">
+                        <span>3. Video</span>
+                    </button>
+                    <button type="button" class="tab-btn" data-filter="web-seo">
+                        <span>4. Web &amp; SEO</span>
+                    </button>
+                    <button type="button" class="tab-btn" data-filter="insta">
+                        <span>5. Client Instagram</span>
+                    </button>
+                    <button type="button" class="tab-btn" data-filter="reviews">
+                        <span>6. Client Reviews</span>
+                    </button>
+                </nav>
+            </header>
+
+            <!-- Dashboard Main Showcase Area -->
+            <section id="deliverables" class="showcase-dashboard-area">
+
+                <!-- ========================================================
+                     THE 6 DELIVERABLE CARDS IN LUXURY LIGHT THEME
+                     ======================================================== -->
+                <div class="showcase-cards-container">
+
+                    <!-- ----------------------------------------------------
+                         CARD 1: PERFORMANCE MARKETING REPORT (CB TRENDZ)
+                         ---------------------------------------------------- -->
+                    <article id="card-performance" class="deliverable-card-lux" data-section="performance">
+                        <!-- Client Tab Row inside Card 1 -->
+                        <div class="card-lux-tabs-row">
+                            <button type="button" class="lux-subtab active" data-sub="cb-trendz">
+                                <span>CB TRENDZ</span>
+                            </button>
+                            <button type="button" class="lux-subtab" data-sub="aaraa-botique">
+                                <span>AARAA BOTIQUE</span>
+                            </button>
+                            <button type="button" class="lux-subtab" data-sub="the-dealoutlet">
+                                <span>THE DEALOUTLET</span>
+                            </button>
+                            <button type="button" class="lux-subtab" data-sub="civilianz-builders">
+                                <span>CIVILIANZ BUILDERS</span>
+                            </button>
+                            <button type="button" class="lux-subtab" data-sub="toner-touch">
+                                <span>TONER TOUCH</span>
+                            </button>
+                            <button type="button" class="lux-subtab" data-sub="urbannest">
+                                <span>URBANNEST</span>
+                            </button>
+                            <button type="button" class="lux-subtab" data-sub="royaloak">
+                                <span>ROYALOAK</span>
+                            </button>
+                        </div>
+
+                        <!-- PANEL 1: CB TRENDZ -->
+                        <div id="perf-panel-cb-trendz" class="perf-subtab-panel active">
+                            <!-- Top Row: 16.jpeg (Left) & 17.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 16.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="16.jpeg"
+                                    data-title="CB Trendz - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="16.jpeg" alt="CB Trendz Meta Ads Campaign Performance Report"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (16.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 17.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="17.jpeg"
+                                    data-title="CB Trendz - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="17.jpeg" alt="CB Trendz Meta Ads Manager Campaigns Table"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (17.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Reach, Impressions & Growth Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Reach, Impressions &amp; Growth Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none"
+                                            aria-label="CB Trendz Reach and Growth Graph">
+                                            <defs>
+                                                <linearGradient id="cbGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 90 Q 95 76, 145 58 T 250 32 T 345 14 L 345 105 L 15 105 Z"
+                                                fill="url(#cbGoldArea)" />
+                                            <path d="M 15 90 Q 95 76, 145 58 T 250 32 T 345 14" fill="none"
+                                                stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="90" r="4.5" fill="#c8a261" />
+                                            <circle cx="120" cy="66" r="4.5" fill="#c8a261" />
+                                            <circle cx="235" cy="36" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="14" r="5.5" fill="#ffffff" stroke="#c8a261"
+                                                stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>637,486</strong>
+                                            <span>Total Impressions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>368,015</strong>
+                                            <span>Total Reach</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>208,007</strong>
+                                            <span>Top Local Awareness</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Conversations) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Conversations</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">CONVERSIONS CHART</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Diwali Offer 10.10.26</strong>
+                                                <span>281 Conversations (&bull; &#8377;21.85 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Saree Prepleating (Active)</strong>
+                                                <span>198 Conversations (&bull; &#8377;17.40 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 71%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Sales - WhatsApp | 19.11.2026 - Saree</strong>
+                                                <span>122 Conversations (&bull; &#8377;20.10 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 44%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Saree Boutique | WhatsApp Leads</strong>
+                                                <span>83 Conversations (&bull; &#8377;14.93 Best CPL)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 30%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 2: AARAA BOTIQUE -->
+                        <div id="perf-panel-aaraa-botique" class="perf-subtab-panel">
+                            <!-- Top Row: 18.jpeg (Left) & 19.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 18.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="18.jpeg"
+                                    data-title="Aaraa Boutique - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap dark-proof-bg">
+                                        <img src="18.jpeg" alt="Aaraa Boutique Meta Ads Campaign Performance Report"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (18.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 19.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="19.jpeg"
+                                    data-title="Aaraa Boutique - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="19.jpeg" alt="Aaraa Boutique Meta Ads Manager Campaigns Table"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (19.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Impressions, Interactions & Growth Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Impressions, Interactions &amp; Growth Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none"
+                                            aria-label="Aaraa Boutique Impressions and Growth Graph">
+                                            <defs>
+                                                <linearGradient id="aaraaGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 92 Q 95 74, 155 54 T 255 30 T 345 12 L 345 105 L 15 105 Z"
+                                                fill="url(#aaraaGoldArea)" />
+                                            <path d="M 15 92 Q 95 74, 155 54 T 255 30 T 345 12" fill="none"
+                                                stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="92" r="4.5" fill="#c8a261" />
+                                            <circle cx="125" cy="64" r="4.5" fill="#c8a261" />
+                                            <circle cx="240" cy="34" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="12" r="5.5" fill="#ffffff" stroke="#c8a261"
+                                                stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>299,541</strong>
+                                            <span>Total Impressions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>2,801</strong>
+                                            <span>Post Interactions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;14,800</strong>
+                                            <span>Total Spend (6 Active)</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Conversations) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Conversations</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">219 CONVERSIONS</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Bridal - 19.05.2026</strong>
+                                                <span>111 Conversations (&bull; &#8377;77.86 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Devasena - Kids Dresses</strong>
+                                                <span>43 Conversations (&bull; &#8377;47.20 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 39%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>23 Hrs Service (Best Efficiency)</strong>
+                                                <span>26 Conversations (&bull; &#8377;22.80 Best CPL)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 24%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Bridal - 13.10.2026 &amp; Hiring</strong>
+                                                <span>39 Conversations (20 Bridal + 19 Hiring)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 35%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 3: THE DEALOUTLET -->
+                        <div id="perf-panel-the-dealoutlet" class="perf-subtab-panel">
+                            <!-- Top Row: 20.jpeg (Left) & 21.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 20.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="20.jpeg"
+                                    data-title="The Deal Outlet - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap dark-proof-bg">
+                                        <img src="20.jpeg" alt="The Deal Outlet Meta Ads Campaign Performance Report"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (20.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 21.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="21.jpeg"
+                                    data-title="The Deal Outlet - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="21.jpeg" alt="The Deal Outlet Meta Ads Manager Campaigns Table"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (21.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Reach, Walk-ins & Sales Growth Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Reach, Walk-ins &amp; Sales Growth Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none"
+                                            aria-label="The Deal Outlet Reach and Sales Growth Graph">
+                                            <defs>
+                                                <linearGradient id="dealoutletGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 95 Q 90 80, 155 56 T 255 32 T 345 12 L 345 105 L 15 105 Z"
+                                                fill="url(#dealoutletGoldArea)" />
+                                            <path d="M 15 95 Q 90 80, 155 56 T 255 32 T 345 12" fill="none"
+                                                stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="95" r="4.5" fill="#c8a261" />
+                                            <circle cx="125" cy="68" r="4.5" fill="#c8a261" />
+                                            <circle cx="240" cy="36" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="12" r="5.5" fill="#ffffff" stroke="#c8a261"
+                                                stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>175,074</strong>
+                                            <span>Total Impressions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;1,46,068</strong>
+                                            <span>Nov Sales (90 Walk-ins)</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;7,057.38</strong>
+                                            <span>Ad Spend (2.23% CTR)</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Conversations & Walk-ins) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Conversations &amp; Sales</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">896 CONVERSIONS</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Shoe Outlet - 02/11/2026 (Active)</strong>
+                                                <span>886 Conversations (&bull; &#8377;7.83 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>November 2026 Store Walk-ins</strong>
+                                                <span>90 Walk-ins (&bull; &#8377;1,46,068 Sales)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 82%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>October 2026 Store Walk-ins</strong>
+                                                <span>81 Walk-ins (&bull; &#8377;1,25,277 Sales)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 74%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Shoe Outlet - 10/09/2026</strong>
+                                                <span>10 Conversations (&bull; &#8377;12.00 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 12%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 4: CIVILIANZ BUILDERS -->
+                        <div id="perf-panel-civilianz-builders" class="perf-subtab-panel">
+                            <!-- Top Row: 22.jpeg (Left) & 23.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 22.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="22.jpeg"
+                                    data-title="Civilianz Builder - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap dark-proof-bg">
+                                        <img src="22.jpeg" alt="Civilianz Builder Meta Ads Campaign Performance Report"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (22.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 23.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="23.jpeg"
+                                    data-title="Civilianz Builder - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="23.jpeg" alt="Civilianz Builder Meta Ads Manager Campaigns Table"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (23.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Impressions, Reach & Bookings Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Reach, Impressions &amp; Bookings Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none"
+                                            aria-label="Civilianz Builders Reach and Bookings Growth Graph">
+                                            <defs>
+                                                <linearGradient id="civilianzGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)"
+                                                stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 92 Q 95 76, 155 54 T 255 30 T 345 12 L 345 105 L 15 105 Z"
+                                                fill="url(#civilianzGoldArea)" />
+                                            <path d="M 15 92 Q 95 76, 155 54 T 255 30 T 345 12" fill="none"
+                                                stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="92" r="4.5" fill="#c8a261" />
+                                            <circle cx="125" cy="64" r="4.5" fill="#c8a261" />
+                                            <circle cx="240" cy="34" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="12" r="5.5" fill="#ffffff" stroke="#c8a261"
+                                                stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>134,759</strong>
+                                            <span>Total Impressions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>55,805</strong>
+                                            <span>Total Reach</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;8,474.54</strong>
+                                            <span>Spend (4 Booked)</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Conversations & Bookings) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Conversations &amp; Bookings</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">131 CONVERSATIONS</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Civilianz-OSR- 16/9/2026 (Top)</strong>
+                                                <span>101 Conversations (&bull; &#8377;50.34 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Civilianz-OSR-29/08/2026</strong>
+                                                <span>30 Conversations (&bull; &#8377;112.99 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 30%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Construction Projects Booked</strong>
+                                                <span>4 Construction Booked (&bull; &#8377;64.68 Avg CPL)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 80%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Civilianz-OSR- 16/9/2026 - Copy</strong>
+                                                <span>Active Daily Budget (&bull; &#8377;300.00 / day)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 45%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 5: TONER TOUCH -->
+                        <div id="perf-panel-toner-touch" class="perf-subtab-panel">
+                            <!-- Top Row: 24.jpeg (Left) & 25.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 24.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="24.jpeg" data-title="TonersTouch - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap dark-proof-bg">
+                                        <img src="24.jpeg" alt="TonersTouch Meta Ads Campaign Performance Report" loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (24.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 25.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="25.jpeg" data-title="TonersTouch - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="25.jpeg" alt="TonersTouch Meta Ads Manager Campaigns Table" loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (25.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Sales & Impressions Growth Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Sales &amp; Impressions Growth Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none" aria-label="TonersTouch Sales and Impressions Growth Graph">
+                                            <defs>
+                                                <linearGradient id="tonerGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 90 Q 85 82, 150 58 T 255 24 T 345 14 L 345 105 L 15 105 Z" fill="url(#tonerGoldArea)" />
+                                            <path d="M 15 90 Q 85 82, 150 58 T 255 24 T 345 14" fill="none" stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="90" r="4.5" fill="#c8a261" />
+                                            <circle cx="135" cy="64" r="4.5" fill="#c8a261" />
+                                            <circle cx="250" cy="24" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="14" r="5.5" fill="#ffffff" stroke="#c8a261" stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>455,794</strong>
+                                            <span>Total Impressions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;6,92,327</strong>
+                                            <span>Sales (+22% Growth)</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;24,211.65</strong>
+                                            <span>Total Ad Spend</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Results & Purchases) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Results &amp; Purchases</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">1,996 RESULTS</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>toners-16.06.2026</strong>
+                                                <span>1,688 Conversations (&bull; &#8377;6.64 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Sales - Test (Active)</strong>
+                                                <span>100 Purchases (&bull; &#8377;85.19 / purchase)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 72%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>TonersTouch-21.05.2026</strong>
+                                                <span>196 Conversations (&bull; 155,594 Reach)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 48%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Sales - Web - 01.11.2026</strong>
+                                                <span>12 Purchases (&bull; &#8377;141.24 / purchase)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 16%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 6: URBANNEST -->
+                        <div id="perf-panel-urbannest" class="perf-subtab-panel">
+                            <!-- Top Row: 26 (1).jpeg (Left) & 27.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 26 (1).jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="26%20(1).jpeg" data-title="Urban Nest Furniture - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap dark-proof-bg">
+                                        <img src="26%20(1).jpeg" alt="Urban Nest Furniture Meta Ads Campaign Performance Report" loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (26.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 27.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="27.jpeg" data-title="Urban Nest Furniture - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="27.jpeg" alt="Urban Nest Furniture Meta Ads Manager Campaigns Table" loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (27.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Reach, Impressions & Lead Growth Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Reach, Impressions &amp; Lead Growth Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none" aria-label="Urban Nest Reach and Lead Growth Graph">
+                                            <defs>
+                                                <linearGradient id="urbannestGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 92 Q 90 74, 155 50 T 255 26 T 345 12 L 345 105 L 15 105 Z" fill="url(#urbannestGoldArea)" />
+                                            <path d="M 15 92 Q 90 74, 155 50 T 255 26 T 345 12" fill="none" stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="92" r="4.5" fill="#c8a261" />
+                                            <circle cx="125" cy="60" r="4.5" fill="#c8a261" />
+                                            <circle cx="240" cy="30" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="12" r="5.5" fill="#ffffff" stroke="#c8a261" stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>637,850</strong>
+                                            <span>Total Impressions</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>247,106</strong>
+                                            <span>Awareness Reach</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;22,033.98</strong>
+                                            <span>Total Ad Spend</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Leads & Reach) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Leads &amp; Awareness</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">5 CAMPAIGNS</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Furniture - Leads - 29/08/2026</strong>
+                                                <span>148 Conversations (&bull; &#8377;57.26 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Furniture - Leads (Best CPL)</strong>
+                                                <span>125 Conversations (&bull; &#8377;47.46 / conv)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 84%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>UNF | Leads | Furniture Enquiries</strong>
+                                                <span>75 Form Leads (&bull; &#8377;58.71 / lead)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 56%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Whatsapp Ads &amp; Brand Awareness</strong>
+                                                <span>30 Conv + 247,106 Reach (&bull; &#8377;4.42 CPM)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 68%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 7: ROYALOAK -->
+                        <div id="perf-panel-royaloak" class="perf-subtab-panel">
+                            <!-- Top Row: 29.jpeg (Left) & 28.jpeg (Right) -->
+                            <div class="cb-proofs-top-grid">
+                                <!-- Left Image: 29.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="29.jpeg" data-title="RoyalOak Thudiyalur - Meta Ads Campaign Performance Report">
+                                    <div class="cb-proof-img-wrap dark-proof-bg">
+                                        <img src="29.jpeg" alt="RoyalOak Thudiyalur Meta Ads Campaign Performance Report" loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Meta Ads Performance Report (29.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right Image: 28.jpeg -->
+                                <div class="cb-proof-card poster-card-item" data-src="28.jpeg" data-title="RoyalOak Thudiyalur - Live Meta Ads Manager Results">
+                                    <div class="cb-proof-img-wrap">
+                                        <img src="28.jpeg" alt="RoyalOak Thudiyalur Meta Ads Manager Campaigns Table" loading="lazy">
+                                    </div>
+                                    <div class="cb-proof-caption-bar">
+                                        <span>Ads Manager Live Campaigns (28.jpeg)</span>
+                                        <span class="cb-proof-zoom-hint">&#128269; View Full</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Row: Graph (Left) & Chart (Right) -->
+                            <div class="cb-charts-bottom-grid">
+                                <!-- Left Side: Graph (Reach, Engagement & Lead Curve) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Reach, Engagement &amp; Lead Growth Curve</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">TREND GRAPH</span>
+                                    </div>
+
+                                    <div class="cb-trend-svg-box">
+                                        <svg class="cb-trend-svg" viewBox="0 0 360 110" preserveAspectRatio="none" aria-label="RoyalOak Thudiyalur Reach and Lead Growth Graph">
+                                            <defs>
+                                                <linearGradient id="royaloakGoldArea" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#c8a261" stop-opacity="0.45" />
+                                                    <stop offset="100%" stop-color="#c8a261" stop-opacity="0.02" />
+                                                </linearGradient>
+                                            </defs>
+                                            <!-- Grid lines -->
+                                            <line x1="0" y1="25" x2="360" y2="25" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <line x1="0" y1="55" x2="360" y2="55" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <line x1="0" y1="85" x2="360" y2="85" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                                            <!-- Area & Curve -->
+                                            <path d="M 15 90 Q 95 72, 160 50 T 260 28 T 345 14 L 345 105 L 15 105 Z" fill="url(#royaloakGoldArea)" />
+                                            <path d="M 15 90 Q 95 72, 160 50 T 260 28 T 345 14" fill="none" stroke="#dfbe82" stroke-width="3" stroke-linecap="round" />
+                                            <!-- Data Points -->
+                                            <circle cx="15" cy="90" r="4.5" fill="#c8a261" />
+                                            <circle cx="125" cy="60" r="4.5" fill="#c8a261" />
+                                            <circle cx="240" cy="30" r="4.5" fill="#10b981" />
+                                            <circle cx="345" cy="14" r="5.5" fill="#ffffff" stroke="#c8a261" stroke-width="2" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="cb-reach-mini-grid">
+                                        <div class="cb-reach-mini-box">
+                                            <strong>73,232</strong>
+                                            <span>Total Reach</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>33,932</strong>
+                                            <span>Post Engagements</span>
+                                        </div>
+                                        <div class="cb-reach-mini-box">
+                                            <strong>&#8377;5,932.19</strong>
+                                            <span>Total Ad Spend</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right Side: Chart (Campaign Results & Efficiency) -->
+                                <div class="cb-chart-panel">
+                                    <div class="dark-card-header">
+                                        <div class="dch-left">
+                                            <strong>Campaign Results &amp; Efficiency</strong>
+                                        </div>
+                                        <span class="live-scaling-pill">2 CAMPAIGNS</span>
+                                    </div>
+
+                                    <div class="cb-hbar-list">
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Festival Leads - 25/10/2026</strong>
+                                                <span>70 Form Leads (&bull; &#8377;68.42 / lead)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 100%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Festival Leads Spend &amp; Reach</strong>
+                                                <span>&#8377;4,789.61 Spent (&bull; 16,107 Reach)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-cyan" style="width: 81%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Engagement Campaign - Oct 25</strong>
+                                                <span>33,932 Engagements (&bull; &#8377;0.03 / eng)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill fill-emerald" style="width: 94%;"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="cb-hbar-row">
+                                            <div class="cb-hbar-meta">
+                                                <strong>Engagement Reach &amp; Frequency</strong>
+                                                <span>57,125 Reach (&bull; 1.66 Avg Freq)</span>
+                                            </div>
+                                            <div class="cb-hbar-track">
+                                                <div class="cb-hbar-fill" style="width: 78%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ----------------------------------------------------
+                         CARD 2: POSTER & CREATIVE BRAND DESIGN (15 Client Posters)
+                         ---------------------------------------------------- -->
+                    <article id="card-poster" class="deliverable-card-lux" data-section="poster">
+
+                        <!-- 15 Posters Responsive Grid -->
+                        <div class="posters-gallery-grid">
+                            <!-- Poster 01 -->
+                            <div class="poster-card-item" data-src="1.jpeg" data-title="Poster 01">
+                                <div class="poster-img-wrap">
+                                    <img src="1.jpeg" alt="Client Poster 01" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">01</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 02 -->
+                            <div class="poster-card-item" data-src="2.jpeg" data-title="Poster 02">
+                                <div class="poster-img-wrap">
+                                    <img src="2.jpeg" alt="Client Poster 02" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">02</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 03 -->
+                            <div class="poster-card-item" data-src="3.jpeg" data-title="Poster 03">
+                                <div class="poster-img-wrap">
+                                    <img src="3.jpeg" alt="Client Poster 03" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">03</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 04 -->
+                            <div class="poster-card-item" data-src="4.jpeg" data-title="Poster 04">
+                                <div class="poster-img-wrap">
+                                    <img src="4.jpeg" alt="Client Poster 04" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">04</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 05 -->
+                            <div class="poster-card-item" data-src="5.jpeg" data-title="Poster 05">
+                                <div class="poster-img-wrap">
+                                    <img src="5.jpeg" alt="Client Poster 05" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">05</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 06 -->
+                            <div class="poster-card-item" data-src="6.jpeg" data-title="Poster 06">
+                                <div class="poster-img-wrap">
+                                    <img src="6.jpeg" alt="Client Poster 06" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">06</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 07 -->
+                            <div class="poster-card-item" data-src="7.jpeg" data-title="Poster 07">
+                                <div class="poster-img-wrap">
+                                    <img src="7.jpeg" alt="Client Poster 07" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">07</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 08 -->
+                            <div class="poster-card-item" data-src="8.jpeg" data-title="Poster 08">
+                                <div class="poster-img-wrap">
+                                    <img src="8.jpeg" alt="Client Poster 08" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">08</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 09 -->
+                            <div class="poster-card-item" data-src="9.jpeg" data-title="Poster 09">
+                                <div class="poster-img-wrap">
+                                    <img src="9.jpeg" alt="Client Poster 09" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">09</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 10 -->
+                            <div class="poster-card-item" data-src="10.jpeg" data-title="Poster 10">
+                                <div class="poster-img-wrap">
+                                    <img src="10.jpeg" alt="Client Poster 10" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">10</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 11 -->
+                            <div class="poster-card-item" data-src="11.jpeg" data-title="Poster 11">
+                                <div class="poster-img-wrap">
+                                    <img src="11.jpeg" alt="Client Poster 11" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">11</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 12 -->
+                            <div class="poster-card-item" data-src="12.jpeg" data-title="Poster 12">
+                                <div class="poster-img-wrap">
+                                    <img src="12.jpeg" alt="Client Poster 12" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">12</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 13 -->
+                            <div class="poster-card-item" data-src="13.jpeg" data-title="Poster 13">
+                                <div class="poster-img-wrap">
+                                    <img src="13.jpeg" alt="Client Poster 13" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">13</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 14 -->
+                            <div class="poster-card-item" data-src="14.jpeg" data-title="Poster 14">
+                                <div class="poster-img-wrap">
+                                    <img src="14.jpeg" alt="Client Poster 14" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">14</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Poster 15 -->
+                            <div class="poster-card-item" data-src="15.jpeg" data-title="Poster 15">
+                                <div class="poster-img-wrap">
+                                    <img src="15.jpeg" alt="Client Poster 15" loading="lazy">
+                                    <div class="poster-hover-overlay">
+                                        <span class="poster-badge-num">15</span>
+                                        <span class="poster-zoom-btn">&#128269; View</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ----------------------------------------------------
+                         CARD 3: VIDEO PRODUCTION & COMMERCIALS
+                         ---------------------------------------------------- -->
+                    <article id="card-video" class="deliverable-card-lux" data-section="video">
+                        <div class="video-showcase-center-box">
+                            <div class="dark-card-header">
+                                <div class="dch-left">
+                                    <strong style="font-size: 15px;">Commercial Video Showcase</strong>
+                                </div>
+                                <span class="live-scaling-pill">10 VIDEOS &bull; 16:9 HD</span>
+                            </div>
+
+                            <div class="video-zigzag-list">
+                                <!-- Video 1 (Left) [Video 16.mp4] -->
+                                <div class="video-zigzag-row zigzag-left">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="Video%2016.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">01</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">ROYALOAK</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 2 (Right) [video 10.mp4] -->
+                                <div class="video-zigzag-row zigzag-right">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2010.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">02</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">ROYALOAK</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 3 (Left) [video 13.mp4] -->
+                                <div class="video-zigzag-row zigzag-left">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2013.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">03</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">CIVILIANZ BUILDERS</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 4 (Right) [video 14.mp4] -->
+                                <div class="video-zigzag-row zigzag-right">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2014.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">04</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">CIVILIANZ BUILDERS</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 5 (Left) [video 4.mp4] -->
+                                <div class="video-zigzag-row zigzag-left">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%204.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">05</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">AARA BOTIQUE</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 6 (Right) [video 5.mp4] -->
+                                <div class="video-zigzag-row zigzag-right">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%205.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">06</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">AARA BOTIQUE</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 7 (Left) [video 15.mp4] -->
+                                <div class="video-zigzag-row zigzag-left">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2015.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">07</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">CB TRENDZ</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 8 (Right) [Video 17 (1).mp4] -->
+                                <div class="video-zigzag-row zigzag-right">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="Video%2017%20(1).mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">08</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">URBAN NEST</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 9 (Left) [video 18.mp4] -->
+                                <div class="video-zigzag-row zigzag-left">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2018.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">09</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">URBAN NEST</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Video 10 (Right) [Video 19.MP4] -->
+                                <div class="video-zigzag-row zigzag-right">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="Video%2019.MP4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-meta">
+                                        <span class="video-zigzag-num">10</span>
+                                        <span class="video-zigzag-pill">16:9 HD Showcase</span>
+                                        <h3 class="video-zigzag-title">SIVI BOUTIQUE AND BRIDALS</h3>
+                                        <div class="video-zigzag-line"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dark-card-footer-banner">
+                                <div class="dcf-left">
+                                    <span class="rocket-pill">&#127916;</span>
+                                    <strong>16:9 Commercial Masters &bull; High-Impact Editing &bull; Sound
+                                        Design</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ----------------------------------------------------
+                         CARD 4: WEBSITE DEVELOPMENT & LOCAL SEO
+                         ---------------------------------------------------- -->
+                    <article id="card-web-seo" class="deliverable-card-lux" data-section="web-seo">
+                        <div class="web-showcase-center-box">
+                            <div class="dark-card-header">
+                                <div class="dch-left">
+                                    <strong style="font-size: 15px;">Live Client Web Deployments</strong>
+                                </div>
+                                <span class="live-scaling-pill">2 VERIFIED SITES</span>
+                            </div>
+
+                            <div class="client-sites-stack">
+                                <!-- Site 1: Dominus EduWorld -->
+                                <div class="browser-preview-frame">
+                                    <div class="browser-top-toolbar">
+                                        <span class="b-dot b-red"></span>
+                                        <span class="b-dot b-yellow"></span>
+                                        <span class="b-dot b-green"></span>
+                                        <a href="https://dominuseduworld.in/" target="_blank" rel="noopener noreferrer"
+                                            class="b-url">dominuseduworld.in &bull; Verified &nearr;</a>
+                                    </div>
+                                    <!-- Website screenshot preview -->
+                                    <div class="browser-screenshot-wrap">
+                                        <a href="https://dominuseduworld.in/" target="_blank" rel="noopener noreferrer"
+                                            title="Visit Dominus EduWorld">
+                                            <img src="dominus-preview.png"
+                                                alt="Dominus EduWorld Website Platform Preview"
+                                                class="browser-screenshot-img" loading="lazy">
+                                        </a>
+                                    </div>
+                                    <div class="browser-preview-body">
+                                        <div class="preview-header-line">
+                                            <span class="preview-brand-tag">DOMINUS EDUWORLD</span>
+                                            <a href="https://dominuseduworld.in/" target="_blank"
+                                                rel="noopener noreferrer" class="visit-site-pill-btn">Open Site
+                                                &rarr;</a>
+                                        </div>
+                                        <h4 class="preview-title">Global Education, Abacus &amp; Vedic Maths Platform
+                                        </h4>
+                                        <div class="preview-badges-row">
+                                            <span class="pbadge">#1 Education Ranking</span>
+                                            <span class="pbadge">Live Student Portal</span>
+                                            <span class="pbadge">99/100 Core Vitals</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Site 2: CB Trendz -->
+                                <div class="browser-preview-frame">
+                                    <div class="browser-top-toolbar">
+                                        <span class="b-dot b-red"></span>
+                                        <span class="b-dot b-yellow"></span>
+                                        <span class="b-dot b-green"></span>
+                                        <a href="https://www.cbtrendz.com/" target="_blank" rel="noopener noreferrer"
+                                            class="b-url">cbtrendz.com &bull; Verified &nearr;</a>
+                                    </div>
+                                    <!-- Website screenshot preview -->
+                                    <div class="browser-screenshot-wrap">
+                                        <a href="https://www.cbtrendz.com/" target="_blank" rel="noopener noreferrer"
+                                            title="Visit CB Trendz">
+                                            <img src="cbtrendz-preview.png"
+                                                alt="CB Trendz Fashion E-Commerce Platform Preview"
+                                                class="browser-screenshot-img" loading="lazy">
+                                        </a>
+                                    </div>
+                                    <div class="browser-preview-body">
+                                        <div class="preview-header-line">
+                                            <span class="preview-brand-tag">CB TRENDZ FASHION</span>
+                                            <a href="https://www.cbtrendz.com/" target="_blank"
+                                                rel="noopener noreferrer" class="visit-site-pill-btn">Open Store
+                                                &rarr;</a>
+                                        </div>
+                                        <h4 class="preview-title">Trendsetting Fashion &bull; E-Commerce Platform</h4>
+                                        <div class="preview-badges-row">
+                                            <span class="pbadge">E-Commerce Architecture</span>
+                                            <span class="pbadge">High-Speed Checkout</span>
+                                            <span class="pbadge">Mobile Responsive</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dark-card-footer-banner">
+                                <div class="dcf-left">
+                                    <span class="rocket-pill">&#128640;</span>
+                                    <strong>Mobile Responsive &bull; Clean Code &bull; SEO Architecture</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ----------------------------------------------------
+                         CARD 5: CLIENT INSTAGRAM PROFILES & FOLLOWERS
+                         ---------------------------------------------------- -->
+                    <article id="card-insta-clients" class="deliverable-card-lux" data-section="insta">
+                        <div class="insta-showcase-center-box">
+                            <div class="dark-card-header">
+                                <div class="dch-left">
+                                    <strong style="font-size: 15px;">Client Instagram Showcase</strong>
+                                </div>
+                                <span class="live-scaling-pill">12 VERIFIED PROFILES</span>
+                            </div>
+
+                            <div class="client-insta-grid">
+                                <!-- Client 1: AARAA BOTIQUE -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">1</span>
+                                            <div>
+                                                <strong class="ci-brand-title">AARA BOTIQUE</strong>
+                                                <span class="ci-handle-sub">@aaraa_botique</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/aaraa_botique/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/aaraa_botique/" target="_blank"
+                                            rel="noopener noreferrer" title="View @aaraa_botique on Instagram">
+                                            <img src="aaraa-botique.png"
+                                                alt="AARA BOTIQUE Instagram Profile - Keerthi Thiraviyam"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#10024; Bridal Blouse &amp; Customised
+                                            Dresses</span>
+                                        <span class="insta-pill-chip">&#127993; Aari Embroidery Classes</span>
+                                        <span class="insta-pill-chip">&#128205; Thudiyalur, Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128101; 3,305 Followers &bull; 184 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 2: O2 MOBILE SERVICE CENTER -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">2</span>
+                                            <div>
+                                                <strong class="ci-brand-title">O2 MOBILE SERVICE</strong>
+                                                <span class="ci-handle-sub">@o2_mobile_service_centre</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/o2_mobile_service_centre/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/o2_mobile_service_centre/" target="_blank"
+                                            rel="noopener noreferrer"
+                                            title="View @o2_mobile_service_centre on Instagram">
+                                            <img src="o2-mobile-service.png"
+                                                alt="O2 Mobile Service Centre Instagram Profile - Coimbatore"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#128142; Premium Phone Repair at Affordable
+                                            Prices</span>
+                                        <span class="insta-pill-chip">&#128242; Glass &amp; Display Replacement</span>
+                                        <span class="insta-pill-chip">&#128205; Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128101; 11.7K Followers &bull; 552 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 3: TONER TOUCH -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">3</span>
+                                            <div>
+                                                <strong class="ci-brand-title">TONER TOUCH</strong>
+                                                <span class="ci-handle-sub">@tonerstouch</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/tonerstouch/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/tonerstouch/" target="_blank"
+                                            rel="noopener noreferrer" title="View @tonerstouch on Instagram">
+                                            <img src="toners-touch.png"
+                                                alt="Toner Touch Instagram Profile - Cosmetic Raw Materials"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#129524; Cosmetic &amp; Skincare Raw
+                                            Materials</span>
+                                        <span class="insta-pill-chip">&#10024; Startup Support &amp; Formulation</span>
+                                        <span class="insta-pill-chip">&#127760; www.tonerstouch.com</span>
+                                        <span class="insta-pill-chip">&#128101; 1,138 Followers &bull; 71 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 4: THE DEALOUTLETZ -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">4</span>
+                                            <div>
+                                                <strong class="ci-brand-title">THE DEALOUTLETZ</strong>
+                                                <span class="ci-handle-sub">@the_deal_outlet_cbe</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/the_deal_outlet_cbe/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/the_deal_outlet_cbe/" target="_blank"
+                                            rel="noopener noreferrer" title="View @the_deal_outlet_cbe on Instagram">
+                                            <img src="the-deal-outlet.png"
+                                                alt="The Deal Outlet Instagram Profile - Multibrand Sports Outlet"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#128095; Multibrand Sports Outlet (Adidas, Puma,
+                                            Nike)</span>
+                                        <span class="insta-pill-chip">&#128205; Saibaba Colony, Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128222; 8525989992 / 9500176152</span>
+                                        <span class="insta-pill-chip">&#128101; 479 Followers &bull; 56 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 5: CB TRENDZ -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">5</span>
+                                            <div>
+                                                <strong class="ci-brand-title">CB TRENDZ</strong>
+                                                <span class="ci-handle-sub">@cbtrendz_official_</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/cbtrendz_official_/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/cbtrendz_official_/" target="_blank"
+                                            rel="noopener noreferrer" title="View @cbtrendz_official_ on Instagram">
+                                            <img src="cbtrendz-official.png"
+                                                alt="CB Trendz Instagram Profile - Ladies Fashion &amp; Accessories"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#128087; Helping Women Look Elegant</span>
+                                        <span class="insta-pill-chip">&#10024; Premium Sarees | Honest Prices</span>
+                                        <span class="insta-pill-chip">&#128150; Trusted by Happy Customers</span>
+                                        <span class="insta-pill-chip">&#128101; 476 Followers &bull; 107 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 6: SIVI BRIDAL JEWELLERY -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">6</span>
+                                            <div>
+                                                <strong class="ci-brand-title">SIVI BOUTIQUE &amp; BRIDAL</strong>
+                                                <span class="ci-handle-sub">@sivi_bridal_jewellery</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/sivi_bridal_jewellery/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/sivi_bridal_jewellery/" target="_blank"
+                                            rel="noopener noreferrer" title="View @sivi_bridal_jewellery on Instagram">
+                                            <img src="sivi-bridal-jewellery.png"
+                                                alt="Sivi Bridal Jewellery Instagram Profile - Coimbatore"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#10024; Bridal Jewellery for Rent / Sale</span>
+                                        <span class="insta-pill-chip">&#128141; Rental Starts from &#8377;499</span>
+                                        <span class="insta-pill-chip">&#128205; Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128101; 768 Followers &bull; 653 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 7: HAS DENTAL -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">7</span>
+                                            <div>
+                                                <strong class="ci-brand-title">HAS DENTAL</strong>
+                                                <span class="ci-handle-sub">@has_dental99</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/has_dental99/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/has_dental99/" target="_blank"
+                                            rel="noopener noreferrer" title="View @has_dental99 on Instagram">
+                                            <img src="has-dental.png"
+                                                alt="HAS Dental Instagram Profile - Hrithic Advanced Speciality Dental Hospital"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#129463; 27+ Years of Trusted Dental Care</span>
+                                        <span class="insta-pill-chip">&#10024; Implant | Aligners | Root Canal</span>
+                                        <span class="insta-pill-chip">&#128205; Chennai &amp; Dindigul</span>
+                                        <span class="insta-pill-chip">&#128172; wa.me/918189962226</span>
+                                        <span class="insta-pill-chip">&#128101; 212 Followers &bull; 31 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 8: CIVILIANZ HI-TECH BUILDER -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">8</span>
+                                            <div>
+                                                <strong class="ci-brand-title">CIVILIANZ HI-TECH BUILDER</strong>
+                                                <span class="ci-handle-sub">@civilianzhitechbuilder</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/civilianzhitechbuilder/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/civilianzhitechbuilder/" target="_blank"
+                                            rel="noopener noreferrer" title="View @civilianzhitechbuilder on Instagram">
+                                            <img src="civilianz-hitech-builder.png"
+                                                alt="Civilianz Hi-Tech Builder Instagram Profile - Coimbatore"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#127959; Home Construction Experts</span>
+                                        <span class="insta-pill-chip">&#128208; Architecture &amp; Turnkey
+                                            Projects</span>
+                                        <span class="insta-pill-chip">&#128205; Saibaba Colony, Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128222; 98436 33388</span>
+                                        <span class="insta-pill-chip">&#128101; 58 Followers &bull; 1 Post</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 9: URBAN NEST -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">9</span>
+                                            <div>
+                                                <strong class="ci-brand-title">URBAN NEST</strong>
+                                                <span class="ci-handle-sub">@urban_nest_2025</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/urban_nest_2025/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/urban_nest_2025/" target="_blank"
+                                            rel="noopener noreferrer" title="View @urban_nest_2025 on Instagram">
+                                            <img src="urban-nest.png" alt="Urban Nest Furniture Instagram Profile"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#128715; Luxury Living &amp; Furniture</span>
+                                        <span class="insta-pill-chip">&#10024; Home Decor &amp; Customization</span>
+                                        <span class="insta-pill-chip">&#128222; 7708877588</span>
+                                        <span class="insta-pill-chip">&#128101; 128 Followers &bull; 44 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 10: ROYALOAK THUDIYALUR -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">10</span>
+                                            <div>
+                                                <strong class="ci-brand-title">ROYALOAK THUDIYALUR</strong>
+                                                <span class="ci-handle-sub">@royaloak.thudiyalur</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/royaloak.thudiyalur/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/royaloak.thudiyalur/" target="_blank"
+                                            rel="noopener noreferrer" title="View @royaloak.thudiyalur on Instagram">
+                                            <img src="royaloak-thudiyalur.png"
+                                                alt="Royaloak Furniture Thudiyalur Instagram Profile"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#128081; India's No. 1 Furniture Brand</span>
+                                        <span class="insta-pill-chip">&#10024; American &bull; Italian &bull; Malaysian
+                                            Designs</span>
+                                        <span class="insta-pill-chip">&#128666; Free Delivery &amp; Installation</span>
+                                        <span class="insta-pill-chip">&#128205; Thudiyalur, Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128101; 53 Followers &bull; 45 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 11: POWERHOUSE BOUNCERS -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">11</span>
+                                            <div>
+                                                <strong class="ci-brand-title">POWERHOUSE BOUNCERS</strong>
+                                                <span class="ci-handle-sub">@powerhouse_bouncers</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/powerhouse_bouncers/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/powerhouse_bouncers/" target="_blank"
+                                            rel="noopener noreferrer" title="View @powerhouse_bouncers on Instagram">
+                                            <img src="powerhouse-bouncers.png"
+                                                alt="PowerHouse Bouncers Instagram Profile - Coimbatore"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#128737; 3+ Yrs Experience | 100%
+                                            Professional</span>
+                                        <span class="insta-pill-chip">&#128110; Male &amp; Female Bouncers | Security |
+                                            PSO</span>
+                                        <span class="insta-pill-chip">&#128205; Coimbatore &amp; Across Tamil
+                                            Nadu</span>
+                                        <span class="insta-pill-chip">&#128101; 52 Followers &bull; 4 Posts</span>
+                                    </div>
+                                </div>
+
+                                <!-- Client 12: HOMEROOT SOLUTIONS -->
+                                <div class="client-insta-item">
+                                    <div class="client-insta-header">
+                                        <div class="ci-title-wrap">
+                                            <span class="ci-num-badge">12</span>
+                                            <div>
+                                                <strong class="ci-brand-title">HOMEROOT SOLUTIONS</strong>
+                                                <span class="ci-handle-sub">@homeroot_solutions</span>
+                                            </div>
+                                        </div>
+                                        <a href="https://www.instagram.com/homeroot_solutions/" target="_blank"
+                                            rel="noopener noreferrer" class="visit-insta-pill-btn">
+                                            <span>Open Profile &nearr;</span>
+                                        </a>
+                                    </div>
+
+                                    <!-- User's uploaded Instagram profile photo -->
+                                    <div class="insta-photo-wrapper">
+                                        <a href="https://www.instagram.com/homeroot_solutions/" target="_blank"
+                                            rel="noopener noreferrer" title="View @homeroot_solutions on Instagram">
+                                            <img src="homeroot-solutions.png"
+                                                alt="Home Root Solutions Instagram Profile - Real Estate &amp; Property Management"
+                                                class="insta-profile-photo-img">
+                                        </a>
+                                    </div>
+
+                                    <div class="insta-metrics-pill-row">
+                                        <span class="insta-pill-chip">&#127969; Real Estate &amp; Property
+                                            Management</span>
+                                        <span class="insta-pill-chip">&#128273; House Rental &amp; Plots
+                                            Investment</span>
+                                        <span class="insta-pill-chip">&#128205; Coimbatore</span>
+                                        <span class="insta-pill-chip">&#128101; 27 Followers &bull; 8 Posts</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dark-card-footer-banner">
+                                <div class="dcf-left">
+                                    <span class="rocket-pill">&#128640;</span>
+                                    <strong>Content Strategy &bull; Reels &bull; Profile Overhaul</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ----------------------------------------------------
+                         CARD 6: REVIEWS OF OUR CLIENTS
+                         ---------------------------------------------------- -->
+                    <article id="card-reviews" class="deliverable-card-lux" data-section="reviews">
+                        <div class="video-showcase-center-box">
+                            <div class="dark-card-header">
+                                <div class="dch-left">
+                                    <strong style="font-size: 15px;">Client Video Testimonials</strong>
+                                </div>
+                                <span class="live-scaling-pill">2 VIDEO REVIEWS &bull; 16:9 HD</span>
+                            </div>
+
+                            <div class="video-zigzag-list">
+                                <!-- Client Review Video 11 (Left) -->
+                                <div class="video-zigzag-row zigzag-left">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2011.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-review-col">
+                                        <div class="review-lux-card">
+                                            <div class="zigzag-review-card-top">
+                                                <div class="review-stars-row">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                                                <span class="zigzag-review-num">01</span>
+                                            </div>
+                                            <blockquote class="review-quote-body">
+                                                &ldquo;Digeetro Digital Solutions elevated our boutique brand across
+                                                Coimbatore. Their reels, bio overhaul, and creative strategy brought
+                                                consistent bridal and Aari class enquiries.&rdquo;
+                                            </blockquote>
+                                            <div class="review-author-row">
+                                                <div class="author-circle av-rk">KT</div>
+                                                <div class="author-meta">
+                                                    <strong>Keerthi Thiraviyam</strong>
+                                                    <small>Founder, Aaraa Botique &bull; Coimbatore</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Client Review Video 12 (Right) -->
+                                <div class="video-zigzag-row zigzag-right">
+                                    <div class="video-frame-16x9">
+                                        <video class="showcase-video-player" controls autoplay muted loop playsinline
+                                            preload="auto">
+                                            <source src="video%2012.mp4" type="video/mp4">
+                                            Your browser does not support HTML5 video.
+                                        </video>
+                                    </div>
+                                    <div class="video-zigzag-review-col">
+                                        <div class="review-lux-card">
+                                            <div class="zigzag-review-card-top">
+                                                <div class="review-stars-row">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                                                <span class="zigzag-review-num">02</span>
+                                            </div>
+                                            <blockquote class="review-quote-body">
+                                                &ldquo;Digeetro transformed our local Coimbatore store into a digital
+                                                brand. Their strategy was clear and performance ads hit the right
+                                                customers instantly.&rdquo;
+                                            </blockquote>
+                                            <div class="review-author-row">
+                                                <div class="author-circle av-nk">TD</div>
+                                                <div class="author-meta">
+                                                    <strong>The Deal Outlet</strong>
+                                                    <small>Multibrand Sports Outlet &bull; Saibaba Colony, CBE</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dark-card-footer-banner">
+                                <div class="dcf-left">
+                                    <span class="rocket-pill">&#11088;</span>
+                                    <strong>5.0 / 5.0 Verified Client Rating &bull; 50+ Projects Delivered</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Contact Modal Drawer ("Let's Talk") -->
+    <div id="contact-modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-glass-card">
+            <button type="button" class="modal-close-btn" id="close-modal-btn"
+                aria-label="Close Contact Dialog">&times;</button>
+            <div class="modal-header">
+                <span class="modal-badge">&#9993; Get In Touch</span>
+                <h2>Let's build your brand presence</h2>
+                <p>Tell us what you're working on. Dhanya U &amp; Gnanaprabu D will connect with you within 24 hours.
+                </p>
+            </div>
+            <form id="contact-dialog-form" class="modal-form">
+                <div class="input-field-group">
+                    <label for="contact-name">Your Full Name</label>
+                    <input type="text" id="contact-name" placeholder="e.g. Anandha Kumar" required>
+                </div>
+                <div class="input-field-group">
+                    <label for="contact-phone">Phone Number</label>
+                    <input type="tel" id="contact-phone" placeholder="e.g. +91 7550180727" required>
+                </div>
+                <div class="input-field-group">
+                    <label for="contact-service">Deliverable Required</label>
+                    <select id="contact-service">
+                        <option value="Performance Marketing Report">Performance Marketing</option>
+                        <option value="Creative Posters">Posters &amp; Brand Design</option>
+                        <option value="Video Production">Commercial Video &amp; Reels</option>
+                        <option value="Website & SEO">Website &amp; Local SEO</option>
+                        <option value="Instagram Growth">Instagram Growth &amp; Profile Overhaul</option>
+                        <option value="Full Package">Full Growth Package</option>
+                    </select>
+                </div>
+                <div class="input-field-group">
+                    <label for="contact-notes">Project Notes</label>
+                    <textarea id="contact-notes" rows="3" placeholder="Tell us about your brand goals..."></textarea>
+                </div>
+                <button type="submit" class="modal-submit-btn">START A PROJECT &rarr;</button>
+                <div id="modal-feedback" class="modal-status-text" aria-live="polite"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Poster Lightbox Modal (Click to View Full Poster) -->
+    <div id="poster-lightbox-modal" class="modal-overlay" aria-hidden="true">
+        <div class="lightbox-dialog-card">
+            <button type="button" class="modal-close-btn" id="close-lightbox-btn"
+                aria-label="Close Lightbox">&times;</button>
+            <div class="lightbox-img-frame">
+                <img id="lightbox-img" src="" alt="Enlarged Poster">
+            </div>
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Popup -->
+    <div id="toast-notify" class="toast-popup" aria-live="polite"></div>
+
+    <!-- Main JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
