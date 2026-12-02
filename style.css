@@ -1547,7 +1547,7 @@ ul, ol { list-style: none; }
 
 @media (max-width: 960px) {
   .cb-charts-bottom-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -2854,43 +2854,47 @@ ul, ol { list-style: none; }
     overflow-x: hidden;
   }
 
-  /* Compact Phone Brand Header Bar */
+  /* Centered Mobile Brand Header Bar */
   .sidebar-panel {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     position: static;
     width: 100%;
     height: auto;
-    padding: 10px 14px;
+    padding: 14px 16px 12px;
     border-right: none;
     border-bottom: 1px solid rgba(192, 132, 252, 0.24);
     overflow: visible;
   }
   .sidebar-brand-box {
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
-    text-align: left;
-    gap: 12px;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
     margin-bottom: 0;
     padding-bottom: 0;
     border-bottom: none;
     width: 100%;
   }
   .brand-squircle-link {
-    width: 44px;
-    height: 44px;
+    width: 56px;
+    height: 56px;
     border-width: 2px;
   }
   .brand-title-meta {
-    text-align: left;
-    flex: 1;
+    text-align: center;
+    width: 100%;
+    flex: none;
     min-width: 0;
   }
   .brand-name {
-    font-size: 11px;
-    letter-spacing: 0.45px;
+    font-size: clamp(13.5px, 4.1vw, 16px);
+    letter-spacing: 0.7px;
+    line-height: 1.25;
+    text-align: center;
   }
   .sidebar-nav-menu { display: none; }
 

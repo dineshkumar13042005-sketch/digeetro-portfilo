@@ -16,8 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 /**
  * 1. Filtering & Navigation Across Deliverable Cards
  */
-function initCardFiltering() 
-{
+function initCardFiltering() {
     const tabButtons = document.querySelectorAll(".top-nav-tabs .tab-btn");
     const sidebarLinks = document.querySelectorAll(".sidebar-nav-menu .nav-item-link");
     const quickAccessChips = document.querySelectorAll(".qa-chip");
@@ -56,7 +55,7 @@ function initCardFiltering()
                 card.classList.add("card-animate-in");
                 card.querySelectorAll(".showcase-video-player").forEach(v => {
                     v.muted = true;
-                    v.play().catch(() => {});
+                    v.play().catch(() => { });
                 });
             } else {
                 card.style.display = "none";
@@ -148,6 +147,7 @@ function initSubTabs() {
 
     function activateSubTab(btn, notify = true) {
         const parentRow = btn.closest(".card-lux-tabs-row");
+
         if (!parentRow) return;
 
         parentRow.querySelectorAll(".lux-subtab").forEach(b => b.classList.remove("active"));
