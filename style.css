@@ -2899,20 +2899,29 @@ ul, ol { list-style: none; }
   .sidebar-nav-menu { display: none; }
 
   .main-dashboard-content {
-    padding: 12px 12px 28px;
+    padding: 10px 12px 24px;
     width: 100%;
     max-width: 100%;
   }
-  .top-dashboard-nav { margin-bottom: 12px; }
+  .top-dashboard-nav { margin-bottom: 10px; }
   .top-nav-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     width: 100%;
     border-radius: 16px;
-    padding: 6px;
+    padding: 5px;
     gap: 4px;
-    flex-wrap: wrap;
-    overflow: visible;
+    overflow: hidden;
   }
-  .tab-btn { font-size: 11px; padding: 6px 10px; }
+  .tab-btn {
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+    text-align: center;
+    font-size: clamp(9.2px, 2.55vw, 11.5px);
+    padding: 7px 4px;
+    letter-spacing: -0.1px;
+  }
 
   .deliverable-card-lux {
     padding: 14px 12px;
